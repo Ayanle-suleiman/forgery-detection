@@ -1,0 +1,12 @@
+Example images for the app.
+
+They are made from the public-domain test photos that ship with the
+scikit-image library (cat, page, cell, horse, text, immunohistochemistry).
+The "tampered_*" files were edited with src/synth.py:
+
+  tampered_copy_move.jpg   part of the image copied to another place
+  tampered_splicing.jpg    an object pasted in from a different photo
+  tampered_removal.jpg     an area removed and filled in (inpainting)
+  authentic_*.jpg          not edited (only saved once as JPEG)
+
+Add your own photos here to see them in the app's "Use a sample image" list.
